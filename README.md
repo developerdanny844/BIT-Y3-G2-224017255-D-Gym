@@ -35,4 +35,4 @@ A complete, full-stack web application built for a university project. It allows
 - `/api/search_classes.php` — JSON API for live search
 
 ## 🎥 Demo Video
-- **Video Link:** (http//..........)
+- **Video Link:** (https://youtu.be/nCTSi_3MqYw)
